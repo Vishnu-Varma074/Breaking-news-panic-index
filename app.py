@@ -8,8 +8,8 @@ from streamlit_autorefresh import st_autorefresh
 # -----------------------------
 # CONFIG
 # -----------------------------
-API_KEY = "pub_d173cb160d284f6bb5f58d6ab5d95901"
-DEFAULT_TOPIC = "war"
+import os
+API_KEY = os.getenv("API_KEY")
 
 st.set_page_config(page_title="Breaking News Panic Index", layout="wide")
 
