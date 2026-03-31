@@ -10,6 +10,7 @@ from streamlit_autorefresh import st_autorefresh
 # -----------------------------
 import os
 API_KEY = os.getenv("API_KEY")
+DEFAULT_TOPIC = "war"
 
 st.set_page_config(page_title="Breaking News Panic Index", layout="wide")
 
